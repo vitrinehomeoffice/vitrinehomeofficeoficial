@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Seja afiliado Vitrine Home Office e simule suas comissões.">
+<title>Seja nosso afiliado | Vitrine Home Office</title>
+<style>
+:root{--ink:#17212b;--muted:#687582;--paper:#f5f7f8;--green:#07834e;--line:#e4e9ed}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.5}
+header{background:#fff;border-bottom:1px solid var(--line);padding:16px 0}.wrap{width:min(850px,92%);margin:auto}.brand{display:block;width:min(292px,72vw);height:auto;max-height:92px;object-fit:contain}
+main{padding:48px 0}.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(22px,5vw,42px);box-shadow:0 12px 35px #17212b0d;text-align:center}
+h1{font-size:clamp(28px,5vw,43px);line-height:1.12;letter-spacing:-1px;margin:0 auto 14px;max-width:700px}.lead{font-size:clamp(17px,2.5vw,21px);font-weight:800;color:var(--green);max-width:680px;margin:0 auto 27px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:13px;max-width:650px;margin:0 auto 36px}.btn{display:flex;align-items:center;justify-content:center;min-height:58px;padding:14px 18px;border-radius:11px;text-decoration:none;font-weight:900;font-size:15px}.btn-primary{background:var(--green);color:white}.btn-secondary{background:#ffc83d;color:#241b00}.btn:hover{filter:brightness(.96);transform:translateY(-1px)}
+.tutorial{max-width:650px;margin:-12px auto 30px;padding:19px 22px;background:#f2f8f5;border:1px solid #d8ebe0;border-radius:13px;text-align:left}.tutorial h2{margin:0 0 13px;text-align:center;font-size:19px}.tutorial-steps{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tutorial-step{display:flex;align-items:flex-start;gap:11px;color:#34443b;font-size:14px}.tutorial-step strong{display:block;color:var(--ink);margin-bottom:2px}.step-number{flex:0 0 29px;height:29px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:900}.simulator{border-top:1px solid var(--line);padding-top:28px;text-align:left;max-width:650px;margin:auto}.simulator h2{text-align:center;font-size:25px;margin:0 0 8px}.simulator>p{text-align:center;color:var(--muted);margin:0 0 23px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}.field input{width:100%;padding:14px;border:1px solid #cfd8de;border-radius:9px;font-size:18px;color:var(--ink);background:#fff}.field input[readonly]{background:#f1f7f4;color:var(--green);font-weight:900}.result{margin-top:16px;background:#edf8f2;border:1px solid #ccebd9;border-radius:12px;padding:18px;text-align:center}.result span{display:block;color:#456454;font-size:13px;font-weight:700}.result strong{display:block;color:var(--green);font-size:clamp(28px,5vw,38px);line-height:1.2;margin-top:4px}.note{text-align:center;color:#7b8790;font-size:12px;margin:15px 0 0}.back{display:inline-block;margin-top:25px;color:var(--green);font-weight:800;text-decoration:none}
+@media(max-width:600px){main{padding:28px 0}.actions,.fields,.tutorial-steps{grid-template-columns:1fr}.btn{min-height:54px}.panel{border-radius:15px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="index(2).html" aria-label="Voltar à Vitrine Home Office"><img class="brand" src="assets/logo-vitrine-home-office.webp" alt="Vitrine Home Office"></a></div></header>
+<main><div class="wrap"><section class="panel">
+<h1>SEJA NOSSO AFILIADO</h1>
+<p class="lead">GANHE 80% DE COMISSÃO POR CADA VENDA REALIZADA DO VITRINE HOME OFFICE.</p>
+<div class="actions">
+<a class="btn btn-primary" href="https://app.perfectpay.com.br/refer/REFPPU15CFZYUP" target="_blank" rel="noopener noreferrer">CADASTRAR NA PERFECTPAY</a>
+<a class="btn btn-secondary" href="https://app.perfectpay.com.br/afilie/PPPBG1KN" target="_blank" rel="noopener noreferrer">SE AFILIAR AGORA</a>
+</div>
+<section class="tutorial" aria-labelledby="tutorial-title">
+<h2 id="tutorial-title">Como começar a ser afiliado</h2>
+<div class="tutorial-steps">
+<div class="tutorial-step"><span class="step-number">1</span><div><strong>Cadastre-se na PerfectPay</strong>Clique no primeiro botão e crie sua conta na plataforma.</div></div>
+<div class="tutorial-step"><span class="step-number">2</span><div><strong>Afilie-se ao Vitrine Home Office</strong>Depois do cadastro, clique em “SE AFILIAR AGORA” para solicitar sua afiliação.</div></div>
+</div>
+</section>
+<section class="simulator" aria-labelledby="sim-title">
+<h2 id="sim-title">Simule seus ganhos</h2>
+<p>O Vitrine Home Office custa R$ 97,00. Sua comissão é de 80% por venda.</p>
+<div class="fields">
+<div class="field"><label for="quantity">Quantidade de vendas</label><input id="quantity" type="number" min="0" step="1" value="1" inputmode="numeric"></div>
+<div class="field"><label for="per-sale">Sua comissão por venda</label><input id="per-sale" type="text" value="R$ 77,60" readonly></div>
+</div>
+<div class="result" aria-live="polite"><span>Você pode ganhar no total</span><strong id="total">R$ 77,60</strong></div>
+<p class="note">Simulação estimada: R$ 97,00 × 80% = R$ 77,60 por venda. O valor efetivo pode depender das condições da plataforma.</p>
+</section>
+<a class="back" href="index(2).html">← Voltar para a página inicial</a>
+</section></div></main>
+<script>
+(function(){const quantity=document.getElementById('quantity');const total=document.getElementById('total');const perSale=document.getElementById('per-sale');const commission=97*0.8;const money=n=>n.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});function update(){let count=Math.max(0,Math.floor(Number(quantity.value)||0));quantity.value=count;perSale.value=money(commission);total.textContent=money(count*commission)}quantity.addEventListener('input',update);update()})();
+</script>
+</body></html>
