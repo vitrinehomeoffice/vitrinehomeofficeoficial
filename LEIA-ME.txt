@@ -1,0 +1,12 @@
+VITRINE HOME OFFICE — página de vendas
+
+Arquivos:
+- index.html: página principal.
+- assets/logo-vitrine-home-office.webp: logo fornecida.
+- assets/perfil-01.jpg até assets/perfil-23.jpg: retratos gerados por IA; o site utiliza 8 deles na seção de comentários.
+
+Publicação:
+1. Envie index.html e a pasta assets/ para o repositório GitHub Pages.
+2. Abra o endereço publicado para testar o vídeo Wistia, os botões Perfect Pay e o carrossel.
+
+A seção apresenta 8 comentários e perfis ilustrativos, não depoimentos verificados de clientes.
